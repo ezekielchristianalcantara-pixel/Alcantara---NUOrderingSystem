@@ -10,6 +10,7 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import android.content.Intent;
 
 public class MainActivity extends AppCompatActivity {
 
@@ -46,7 +47,8 @@ public class MainActivity extends AppCompatActivity {
 
         if (username.equals("student") && password.equals("12345")) {
             Toast.makeText(this, "Login Successful!", Toast.LENGTH_SHORT).show();
-            // Intent to the dashboard will be added in the next step
+            Intent intent = new Intent(MainActivity.this, DashboardActivity.class);
+            startActivity(intent);
         } else {
             Toast.makeText(this, "Invalid username or password!", Toast.LENGTH_SHORT).show();
         }
