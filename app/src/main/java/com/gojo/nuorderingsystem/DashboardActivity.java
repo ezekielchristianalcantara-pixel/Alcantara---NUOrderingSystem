@@ -16,7 +16,7 @@ import androidx.core.view.WindowInsetsCompat;
 public class DashboardActivity extends AppCompatActivity {
 
     private String username;
-    private CheckBox cbBurger, cbPizza, cbFries, cbSpaghetti;
+    private CheckBox cbBurger, cbFries, cbIcedTea;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -31,9 +31,8 @@ public class DashboardActivity extends AppCompatActivity {
 
         TextView tvUsername = findViewById(R.id.tvUsername);
         cbBurger = findViewById(R.id.cbBurger);
-        cbPizza = findViewById(R.id.cbPizza);
         cbFries = findViewById(R.id.cbFries);
-        cbSpaghetti = findViewById(R.id.cbSpaghetti);
+        cbIcedTea = findViewById(R.id.cbIcedTea);
         Button btnShare = findViewById(R.id.btnShare);
 
         username = getIntent().getStringExtra("username");
@@ -47,22 +46,31 @@ public class DashboardActivity extends AppCompatActivity {
 
     private void shareOrder() {
         StringBuilder order = new StringBuilder();
+        int total = 0;
 
-        if (cbBurger.isChecked()) order.append("- Burger\n");
-        if (cbPizza.isChecked()) order.append("- Pizza\n");
-        if (cbFries.isChecked()) order.append("- Fries\n");
-        if (cbSpaghetti.isChecked()) order.append("- Spaghetti\n");
+        if (cbBurger.isChecked()) {
+            order.append("- Burger (₱65)\n");
+            total += 65;
+        }
+        if (cbFries.isChecked()) {
+            order.append("- Fries (₱45)\n");
+            total += 45;
+        }
+        if (cbIcedTea.isChecked()) {
+            order.append("- Iced Tea (₱35)\n");
+            total += 35;
+        }
 
         if (order.length() == 0) {
             Toast.makeText(this, "Please select at least one item.", Toast.LENGTH_SHORT).show();
             return;
         }
 
-        String message = "Order of " + username + ":\n" + order;
+        String message = "Order of " + username + ":\n" + order + "Total: ₱" + total;
 
         Intent shareIntent = new Intent(Intent.ACTION_SEND);
         shareIntent.setType("text/plain");
         shareIntent.putExtra(Intent.EXTRA_TEXT, message);
-        startActivity(Intent.createChooser(shareIntent, "Share order via"));
+        startActivity(Intent.createChooser(shareIntent, "Share Order"));
     }
 }

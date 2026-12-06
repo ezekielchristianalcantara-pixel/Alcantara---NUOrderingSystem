@@ -13,7 +13,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
-        android:text="Dashboard"
+        android:text="NU Ordering System"
         android:textSize="26sp"
         android:textStyle="bold"
         android:textColor="#1E3A8A" />
@@ -31,7 +31,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:layout_marginTop="32dp"
-        android:text="Choose your food:"
+        android:text="Choose your food"
         android:textSize="16sp"
         android:textStyle="bold"
         android:textColor="#000000" />
@@ -41,28 +41,21 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="8dp"
-        android:text="Burger"
-        android:textColor="#000000" />
-
-    <CheckBox
-        android:id="@+id/cbPizza"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="Pizza"
+        android:text="Burger  •  ₱65"
         android:textColor="#000000" />
 
     <CheckBox
         android:id="@+id/cbFries"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Fries"
+        android:text="Fries  •  ₱45"
         android:textColor="#000000" />
 
     <CheckBox
-        android:id="@+id/cbSpaghetti"
+        android:id="@+id/cbIcedTea"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:text="Spaghetti"
+        android:text="Iced Tea  •  ₱35"
         android:textColor="#000000" />
 
     <Button
