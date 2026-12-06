@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
-    android:id="@+id/dashboard"
+    android:id="@+id/main"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:orientation="vertical"
-    android:gravity="center"
+    android:gravity="center_horizontal"
     android:padding="32dp"
     android:background="#FFFFFF">
 
@@ -12,10 +12,11 @@
         android:id="@+id/tvDashboardTitle"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
         android:text="Dashboard"
-        android:textColor="#1E3A8A"
         android:textSize="26sp"
-        android:textStyle="bold" />
+        android:textStyle="bold"
+        android:textColor="#1E3A8A" />
 
     <TextView
         android:id="@+id/tvUsername"
@@ -25,5 +26,52 @@
         android:text="Welcome!"
         android:textSize="18sp"
         android:textColor="#666666" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="32dp"
+        android:text="Choose your food:"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:textColor="#000000" />
+
+    <CheckBox
+        android:id="@+id/cbBurger"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Burger"
+        android:textColor="#000000" />
+
+    <CheckBox
+        android:id="@+id/cbPizza"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pizza"
+        android:textColor="#000000" />
+
+    <CheckBox
+        android:id="@+id/cbFries"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Fries"
+        android:textColor="#000000" />
+
+    <CheckBox
+        android:id="@+id/cbSpaghetti"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Spaghetti"
+        android:textColor="#000000" />
+
+    <Button
+        android:id="@+id/btnShare"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Share Order"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#1E3A8A" />
 
 </LinearLayout>
